@@ -8,4 +8,5 @@ A collection of projects and labs completed during the Google Cybersecurity Cert
 - [Security Audit](https://github.com/RLineham/Security-Audit)
 - [Applying Filters in SQL](https://github.com/RLineham/Apply-Filters-to-SQL-Queries)
 - [Incident Report Analysis](https://github.com/RLineham/Incident-Report-Analysis)
+- [Vulnerability Assessment Report](https://github.com/RLineham/Vulnerability-Assessment-Report)
 - [Python Algorithm](https://github.com/RLineham/Python-Algorithm)
